@@ -1,5 +1,15 @@
 # MusicBrainz Compare
-- Compare artist tracks with [MusicBrainz](https://musicbrainz.org/) recordings, if the MBID tag is present
+Compare an artist's collection with [MusicBrainz](https://musicbrainz.org/) recordings (if the artist has an MBID associated with it)
+
+* **Exact MBID match**: The MBID of the track matched a recording in MusicBrainz
+* **Duplicate name of exact match**: Another recording was found in MusicBrainz with the same name as a previous exact match
+* **Missing**: A recording was found on MusicBrainz but is missing from your library
+
+By default only 'standard' recordings are visible to reduce clutter, but more types can be toggled to appear using the checkboxes
+
+Click a track name to be taken to the MusicBrainz recording page of said track
+
+<img src="https://user-images.githubusercontent.com/5735900/132001824-b880e5d8-dd18-41a0-a192-50e0400911b1.jpg" width=754 />
 
 # Smartlist autoplay
 - If enabled, the queue will be topped up with additional songs from the selected smartlist 

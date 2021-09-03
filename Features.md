@@ -43,3 +43,5 @@ Or for more granular control, create an advanced search and apply multiple ratin
 <img src="https://user-images.githubusercontent.com/5735900/132008426-654479db-6c0c-42a7-bdb3-cd692f9f6aa4.jpg" width=634 alt="Mass assign ratings screenshot" />
 
 # Search albums by date range
+
+<img src="https://user-images.githubusercontent.com/5735900/132008854-70b39fd9-e41c-4f99-a9f4-3cc1b6583cbf.jpg" width=800 alt="Albums by date range screenshot" />

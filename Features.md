@@ -29,7 +29,17 @@ Artist & album images influence the colors of the interface
 
 # Skip songs below a specified rating
 
+If enabled, any actions such as Play or Shuffle on multi-track items (albums, artists, playlists etc) will skip songs with a rating below the threshold
+
+A little number also appears to indicate the active threshold
+
+<img src="https://user-images.githubusercontent.com/5735900/132006568-a372c7b1-4bec-4924-a8c5-44d994399300.jpg" width=309 alt="Skip song below rating screenshot" />
+
 # 'Unrated' dashboard + mass assign
-- Chip away at critiquing your library with a random selection of unrated artists, albums and songs
+Chip away at critiquing your library with a random selection of unrated artists, albums and songs
+
+Or for more granular control, create an advanced search and apply multiple ratings in bulk
+
+<img src="https://user-images.githubusercontent.com/5735900/132008426-654479db-6c0c-42a7-bdb3-cd692f9f6aa4.jpg" width=634 alt="Mass assign ratings screenshot" />
 
 # Search albums by date range

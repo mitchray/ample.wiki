@@ -17,7 +17,7 @@ If enabled, the queue will be topped up with additional songs from the selected 
 <img src="https://user-images.githubusercontent.com/5735900/132004112-45faba67-fd68-4d0e-994f-f639417643ee.jpg" width="294" alt="Smartlist autoplay screenshot" />
 
 # Dark & light mode with adaptive interface colors
-Artist & album images influence the colors of the interface
+Artist & album images influence the colors of the interface (when there is a dominant color)
 
 <img src="https://user-images.githubusercontent.com/5735900/132006105-858d65f0-0c5d-41a2-8a27-7821883c4f53.jpg" width=603 alt="Color variations screenshot" />
 

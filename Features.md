@@ -9,12 +9,12 @@ By default only 'standard' recordings are visible to reduce clutter, but more ty
 
 Click a track name to be taken to the MusicBrainz recording page of said track
 
-<img src="https://user-images.githubusercontent.com/5735900/132001824-b880e5d8-dd18-41a0-a192-50e0400911b1.jpg" width="754" alt="MusicBrainz compare screenshot" /> 
+<img src="https://user-images.githubusercontent.com/5735900/168281112-d6c8a532-08e1-405c-863d-85abaa3862bf.png" width="688" alt="MusicBrainz compare screenshot" /> 
 
 # Smartlist autoplay
 If enabled, the queue will be topped up with additional songs from the selected smartlist once it nears the end
 
-<img src="https://user-images.githubusercontent.com/5735900/132004112-45faba67-fd68-4d0e-994f-f639417643ee.jpg" width="294" alt="Smartlist autoplay screenshot" />
+<img src="https://user-images.githubusercontent.com/5735900/168281182-e9f3b078-d87a-4a37-a10f-862faf5e902a.png" width="239" alt="Smartlist autoplay screenshot" />
 
 # Dark & light mode with adaptive interface colors
 Artist & album images influence the colors of the interface (when there is a dominant color)
@@ -25,7 +25,7 @@ Artist & album images influence the colors of the interface (when there is a dom
 - Will apply any ReplayGain or EBU R 128 gain if tags are present
 - Night mode boosts quieter parts of songs
 
-<img src="https://user-images.githubusercontent.com/5735900/132005374-4c65d64a-88ff-4a4d-bec7-2bae3b0f6d3d.jpg" width=192 alt="Volume settings screenshot" />
+<img src="https://user-images.githubusercontent.com/5735900/168281266-dd31f820-a4c8-4c44-b67c-e6bf86ccfca0.png" width=316 alt="Volume settings screenshot" />
 
 # Skip songs below a specified rating
 
@@ -33,15 +33,15 @@ If enabled, any actions such as Play or Shuffle on multi-track items (albums, ar
 
 A little number also appears to indicate the active threshold
 
-<img src="https://user-images.githubusercontent.com/5735900/132006568-a372c7b1-4bec-4924-a8c5-44d994399300.jpg" width=309 alt="Skip song below rating screenshot" />
+<img src="https://user-images.githubusercontent.com/5735900/168281308-eaffbdee-333d-4f67-be6b-37f22dcde667.png" width=163 alt="Skip song below rating screenshot" />
 
-# 'Unrated' dashboard + mass assign
+# 'Unrated' dashboard + Multi-rater
 Chip away at critiquing your library with a random selection of unrated artists, albums and songs
 
 Or for more granular control, create an advanced search and apply multiple ratings in bulk
 
-<img src="https://user-images.githubusercontent.com/5735900/132008426-654479db-6c0c-42a7-bdb3-cd692f9f6aa4.jpg" width=634 alt="Mass assign ratings screenshot" />
+<img src="https://user-images.githubusercontent.com/5735900/168281398-ce07e7f6-1ba9-487b-adbf-2da4ecb1e8d2.png" width=685 alt="Mass assign ratings screenshot" />
 
 # Search albums by date range
 
-<img src="https://user-images.githubusercontent.com/5735900/132008854-70b39fd9-e41c-4f99-a9f4-3cc1b6583cbf.jpg" width=800 alt="Albums by date range screenshot" />
+<img src="https://user-images.githubusercontent.com/5735900/168281445-81bda042-5faf-4c42-a8dd-d180490b0625.png" width=830 alt="Albums by date range screenshot" />

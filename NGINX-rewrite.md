@@ -1,7 +1,7 @@
 ```
 location /ample {
     if (!-e $request_filename) {
-        rewrite ^(.*)$ /ample/index.php;
+        rewrite ^(.*)$ /ample/index.html;
     }
 }
 ```
